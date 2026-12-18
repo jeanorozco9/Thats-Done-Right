@@ -81,7 +81,8 @@
 <link rel="preload" as="image" href="hero-bkg-1440.webp" media="(min-width: 769px)" fetchpriority="high" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" /></noscript>
 <link rel="dns-prefetch" href="https://js.stripe.com" />
 <link rel="dns-prefetch" href="https://places.googleapis.com" />
 <link rel="dns-prefetch" href="https://djigwfatupycyfozivuu.supabase.co" />
@@ -1447,6 +1448,7 @@ footer {
       "url": "https://thatsdoneright.com",
       "email": "team@thatsdoneright.com",
       "image": "https://thatsdoneright.com/hero-bkg-2026-07-04-v2.jpg",
+      "logo": "https://thatsdoneright.com/favicon-512.png",
       "slogan": "Lawn mowing done right — instant quote, no contracts, pay after service",
       "address": {
         "@type": "PostalAddress",
@@ -1486,7 +1488,6 @@ footer {
         {"@type": "City", "name": "Missouri City",  "addressRegion": "TX", "addressCountry": "US"},
         {"@type": "City", "name": "Tomball",        "addressRegion": "TX", "addressCountry": "US"},
         {"@type": "City", "name": "Conroe",         "addressRegion": "TX", "addressCountry": "US"},
-        {"@type": "City", "name": "Crosby",         "addressRegion": "TX", "addressCountry": "US"},
         {"@type": "City", "name": "Mont Belvieu",   "addressRegion": "TX", "addressCountry": "US"},
         {"@type": "City", "name": "Cove",           "addressRegion": "TX", "addressCountry": "US"},
         {"@type": "City", "name": "Beach City",     "addressRegion": "TX", "addressCountry": "US"},
@@ -1495,7 +1496,26 @@ footer {
         {"@type": "City", "name": "Stowell",        "addressRegion": "TX", "addressCountry": "US"},
         {"@type": "City", "name": "Hankamer",       "addressRegion": "TX", "addressCountry": "US"},
         {"@type": "City", "name": "Wallisville",    "addressRegion": "TX", "addressCountry": "US"},
-        {"@type": "City", "name": "Old River-Winfree", "addressRegion": "TX", "addressCountry": "US"}
+        {"@type": "City", "name": "Old River-Winfree", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Friendswood", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Stafford", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Cleveland", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Dayton", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Liberty", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Splendora", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Hull", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Devers", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Daisetta", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Raywood", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Hardin", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "New Caney", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Rye", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Romayor", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Huffman", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Shepherd", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Ace", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Saratoga", "addressRegion": "TX", "addressCountry": "US"},
+        {"@type": "City", "name": "Nome", "addressRegion": "TX", "addressCountry": "US"}
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -1689,8 +1709,8 @@ footer {
       <ellipse class="foliage" cx="138" cy="104" rx="30" ry="22"/>
     </svg>
   </div>
-  <h1 class="hero-logo">That's Done Right<span style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;"> — Lawn Mowing Service in Houston TX</span></h1>
-  <p class="hero-tagline">Lawn Mowing Service &nbsp;·&nbsp; No Contracts &nbsp;·&nbsp; Instant Quote</p>
+  <p class="hero-logo">That's Done Right</p>
+  <h1 class="hero-tagline">Houston TX Lawn Mowing Service &nbsp;·&nbsp; No Contracts &nbsp;·&nbsp; Instant Quote</h1>
   <p class="hero-subline">Houston &nbsp;·&nbsp; Katy &nbsp;·&nbsp; Crosby TX</p>
   <!-- Promo announcement pill — shown only when ?promo=first-mow is verified -->
   <div id="promoTopBanner" style="display:none;margin-bottom:1.2rem;">
@@ -2107,6 +2127,30 @@ footer {
     </div>
   </section>
 
+  <!-- What's included — on-page service copy for search -->
+  <section class="how-section" aria-labelledby="included-heading">
+    <h2 class="section-title" id="included-heading">Lawn Mowing in <span>Houston TX</span></h2>
+    <p class="section-sub">Reliable, flat-rate lawn care for Houston, Katy, Cypress, Humble, Crosby &amp; surrounding suburbs</p>
+    <div class="steps">
+      <div class="step-card">
+        <h3 class="step-title">Every Mow Includes</h3>
+        <p class="step-desc">Mowing your front and back yard, edging along sidewalks and driveways, and blowing clippings off hard surfaces — so your lawn looks sharp every visit.</p>
+      </div>
+      <div class="step-card">
+        <h3 class="step-title">Weekly or Bi-Weekly</h3>
+        <p class="step-desc">Choose weekly lawn mowing for peak Houston growing season or every-two-weeks service to keep your yard tidy year-round. Change or cancel anytime.</p>
+      </div>
+      <div class="step-card">
+        <h3 class="step-title">Flat-Rate Pricing</h3>
+        <p class="step-desc">Your price is based on your exact lawn size from property records — no in-person estimates, no hidden fees, and no long-term contracts.</p>
+      </div>
+      <div class="step-card">
+        <h3 class="step-title">Vetted Local Pros</h3>
+        <p class="step-desc">Every lawn care contractor is screened for experience, equipment and references. You get a photo when the job is done and pay only after service.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section id="faq" style="padding:4.5rem 1.5rem 0;" aria-labelledby="faq-heading">
     <div class="faq-heading">
@@ -2185,6 +2229,25 @@ footer {
       <span class="zone-pill active">✓ Hankamer</span>
       <span class="zone-pill active">✓ Wallisville</span>
       <span class="zone-pill active">✓ Old River-Winfree</span>
+      <span class="zone-pill active">✓ Friendswood</span>
+      <span class="zone-pill active">✓ Stafford</span>
+      <span class="zone-pill active">✓ Cleveland</span>
+      <span class="zone-pill active">✓ Dayton</span>
+      <span class="zone-pill active">✓ Liberty</span>
+      <span class="zone-pill active">✓ Splendora</span>
+      <span class="zone-pill active">✓ Hull</span>
+      <span class="zone-pill active">✓ Devers</span>
+      <span class="zone-pill active">✓ Daisetta</span>
+      <span class="zone-pill active">✓ Raywood</span>
+      <span class="zone-pill active">✓ Hardin</span>
+      <span class="zone-pill active">✓ New Caney</span>
+      <span class="zone-pill active">✓ Rye</span>
+      <span class="zone-pill active">✓ Romayor</span>
+      <span class="zone-pill active">✓ Huffman</span>
+      <span class="zone-pill active">✓ Shepherd</span>
+      <span class="zone-pill active">✓ Ace</span>
+      <span class="zone-pill active">✓ Saratoga</span>
+      <span class="zone-pill active">✓ Nome</span>
     </div>
   </section>
 
